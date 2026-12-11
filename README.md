@@ -44,6 +44,10 @@
 
 ## 实现效果
 
+### 参数和性能对比图
+![总图](img/zong.png "总览图")
+
+
 ### EmoSet 5-shot 跨域对比
 
 在 EmoSet 每类 5 张标注图像的训练设置下，对比模型在 SER30K、EmotionROI、Emo8、Abstract、ArtPhoto 和 FI（Flickr & Instagram）六个目标数据集上的分类准确率。数值与会议信息沿用项目提供的对比记录。准确率以百分数表示，加粗标出各列最高均值。Macro 为六个目标域平均准确率的等权平均值。GalLoP 按原始记录仅列出均值。
