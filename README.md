@@ -48,7 +48,7 @@
 
 在 EmoSet 每类 5 张标注图像的训练设置下，对比模型在 SER30K、EmotionROI、Emo8、Abstract、ArtPhoto 和 FI（Flickr & Instagram）六个目标数据集上的分类准确率。数值与会议信息沿用项目提供的对比记录。准确率以百分数表示，加粗标出各列最高均值。Macro 为六个目标域平均准确率的等权平均值。GalLoP 按原始记录仅列出均值。
 
-| Setting | Method | Venue | SER30K | EmotionROI | Emo8 | Abstract | ArtPhoto | FI | Macro |
+| Method | Venue | SER30K | EmotionROI | Emo8 | Abstract | ArtPhoto | FI | Macro |
 | :---: | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | MaPLe | CVPR 2023 | 50.68 ± 8.42 | 55.32 ± 2.66 | 49.36 ± 0.65 | 28.44 ± 3.91 | 40.62 ± 1.46 | 42.58 ± 2.57 | 44.50 |
 | PromptSRC | ICCV 2023 | 52.90 ± 8.00 | 54.90 ± 3.80 | 46.84 ± 3.25 | 26.22 ± 5.76 | 39.42 ± 1.29 | 45.46 ± 2.65 | 44.29 |
